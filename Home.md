@@ -1,1 +1,1 @@
-![](https://thumb.ibb.co/j4PxTe/iec104.png)
+![](https://preview.ibb.co/efKWoe/iec104.png)
