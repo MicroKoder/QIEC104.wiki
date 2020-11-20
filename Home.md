@@ -6,3 +6,6 @@
 
 ## Импорт из excel
 ![](https://i.ibb.co/tCcxbwN/3.png)
+
+## Описание меню
+![](https://i.ibb.co/qy9ZB3f/4.png)
