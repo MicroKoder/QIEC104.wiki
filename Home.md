@@ -16,6 +16,7 @@
 - Single request (by right click on the table)
 - See events in log
 - Import database from Excel file
+- Additional watch dialog might me helpful if your server sends a bunch of signals
 
 ## Supported types
 ### Commands
